@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ExemploNetflix" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+         <item name="colorPrimary">#E21909</item>
+        <item name="colorPrimaryDark">#750803</item>
+       <item name="android:textColor">@color/white</item>
+        <item name="colorAccent">#E21909</item>
+    </style>
+
+    <style name="Theme.ExemploNetflix" parent="Base.Theme.ExemploNetflix" />
+</resources>
